@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Master</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="quiz-card">
+
+        <div class="header">
+
+            <h1>Quiz Master</h1>
+
+            <div class="timer">
+
+                Time:
+                <span id="time">30</span>s
+
+            </div>
+
+        </div>
+
+        <div class="progress">
+
+            <div class="progress-bar"
+                 id="progressBar"></div>
+
+        </div>
+
+        <div class="question-count">
+
+            Question
+
+            <span id="currentQuestion">1</span>
+
+            /
+
+            <span id="totalQuestions">10</span>
+
+        </div>
+
+        <h2 id="question">
+
+            Loading...
+
+        </h2>
+
+        <div id="answers"
+             class="answers">
+
+        </div>
+
+        <button
+            id="nextBtn">
+
+            Next Question →
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Result Screen -->
+
+<div class="result-screen"
+     id="resultScreen">
+
+    <div class="result-card">
+
+        <h1>
+
+            🎉 Quiz Completed
+
+        </h1>
+
+        <h2>
+
+            Your Score
+
+        </h2>
+
+        <h1 id="score">
+
+            0 / 10
+
+        </h1>
+
+        <button id="restartBtn">
+
+            Restart Quiz
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="questions.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
